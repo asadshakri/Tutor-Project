@@ -1,4 +1,11 @@
-Step 1 : Create a database table (use any database of your choice - MySQL, MongoDB, PostgreSQL, etc.) with the structure below:
+--------TECH STACK-------
+Frontend: HTML, CSS, BOOTSTRAP, JAVASCRIPT
+Backend: NODE.JS, EXPRESS.JS, SEQUELIZE
+Database: MYSQL
+
+
+
+Step 1 : Create a database table with the structure below:
 
 Table Name: live_sessions
 
